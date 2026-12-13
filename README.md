@@ -22,4 +22,6 @@ Code, inputs and raw results for a study of how the state of long-running LLM ag
 - Replay timings were taken on a laptop on battery and are indicative only. One replay cell (`full`, n = 2000) was not run for lack of disk.
 - One `gen_id` in `cost.jsonl` was replaced by a hash prefix (see `RETURN-README.md`).
 
+Licensed under the MIT License (`LICENSE`), which covers the code and the data files in this repository.
+
 No API keys are included.
