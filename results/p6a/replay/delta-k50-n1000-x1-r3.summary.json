@@ -1,0 +1,20 @@
+{
+ "name": "delta-k50-n1000-x1-r3",
+ "variant": "delta",
+ "k": 50,
+ "n": 1000,
+ "size_mult": 1,
+ "rep": 3,
+ "bytes_end": 36278672,
+ "bytes_after_vacuum": 31264768,
+ "checkpoint_rows": 3000,
+ "oldest_checkpoint_messages": 0,
+ "content_ok": true,
+ "write_s_total": 5.988754165824503,
+ "write_s_median": 0.005158104468137026,
+ "write_s_p95": 0.01801816700026393,
+ "write_s_last100_median": 0.008758625481277704,
+ "delete_s_total": 0,
+ "restore_s_final": 0.007502750027924776,
+ "restore_s_max": 0.009065999649465084
+}

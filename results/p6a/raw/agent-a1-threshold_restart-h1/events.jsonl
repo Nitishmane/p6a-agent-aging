@@ -1,0 +1,13 @@
+{"t": "2026-11-13T22:13:11Z", "event": "start", "start_n": 0, "args": {"agent": "A1", "interactions": 1000, "rate": 0.17, "probe_start": 250, "probe_every": 250, "rejuv": "threshold_restart", "backend": "hosted", "port": 0, "rejuv_every": 250, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "agent-a1-threshold_restart-h1"}}
+{"t": "2026-11-13T22:13:11Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-11-13T22:13:12Z", "event": "agent_started", "ready_s": 1.0492583331651986, "pid": 63996, "port": 60571, "backend": "hosted"}
+{"t": "2026-11-13T22:14:13Z", "event": "footprint_baseline", "bytes": 109546112}
+{"t": "2026-11-13T22:38:36Z", "event": "probe", "n": 250, "tag": "scheduled", "accuracy": 1.0, "n_eligible": 50, "seconds": 54.630081832874566}
+{"t": "2026-11-13T23:03:05Z", "event": "probe", "n": 500, "tag": "scheduled", "accuracy": 0.9666666666666667, "n_eligible": 60, "seconds": 51.8932093330659}
+{"t": "2026-11-13T23:09:18Z", "event": "probe", "n": 557, "tag": "pre_action", "accuracy": 0.9333333333333333, "n_eligible": 60, "seconds": 89.60826595919207}
+{"t": "2026-11-13T23:10:48Z", "event": "footprint_baseline", "bytes": 130189696}
+{"t": "2026-11-14T01:33:30Z", "event": "probe", "n": 557, "tag": "post_action", "accuracy": 0.9333333333333333, "n_eligible": 60, "seconds": 293.90996275004}
+{"t": "2026-11-14T01:49:43Z", "event": "probe", "n": 750, "tag": "scheduled", "accuracy": 0.8666666666666667, "n_eligible": 60, "seconds": 46.750615291297436}
+{"t": "2026-11-14T02:11:27Z", "event": "probe", "n": 1000, "tag": "scheduled", "accuracy": 0.8, "n_eligible": 60, "seconds": 44.304216417018324}
+{"t": "2026-11-14T02:11:27Z", "event": "stopped", "elapsed_s": 5925.158773333766, "budget_stop": false}
+{"t": "2026-11-14T02:11:32Z", "event": "ckpt_db_deleted", "bytes": 1837319456, "checkpoints": 3000, "sizes_csv": "results/p6a/tables/agent-a1-threshold_restart-h1-checkpoint-sizes.csv", "policy": "hosted batch disk cap (export sizes, then delete)"}

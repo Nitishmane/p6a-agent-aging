@@ -1,0 +1,1 @@
+{"args": {"agent": "A1", "interactions": 150, "rate": 0.0, "probe_start": 150, "probe_every": 250, "rejuv": "compaction", "backend": "hosted", "port": 0, "rejuv_every": 150, "rejuv_every_s": 3600, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.0, "prune_cap": 200, "max_hours": 2.0, "run_id": "pilot-hosted-a1"}, "elapsed_s": 620.9838032918051}

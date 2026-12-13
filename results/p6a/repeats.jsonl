@@ -1,0 +1,46 @@
+{"t": "2026-12-11T19:50:27Z", "event": "batch_start", "spent_usd": 0.07270810799999994, "budget_usd": 9.9}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a1-none-s1", "pid": 57962, "seed": 20261111}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a1-context_reset-s1", "pid": 57963, "seed": 20261111}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a1-pruning-s1", "pid": 57964, "seed": 20261111}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a2-none-s1", "pid": 57965, "seed": 20261111}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a2-compaction-s1", "pid": 57966, "seed": 20261111}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a2-none-s2", "pid": 57967, "seed": 20261112}
+{"t": "2026-12-11T19:50:27Z", "event": "run_started", "run": "agent-a2-compaction-s2", "pid": 57968, "seed": 20261112}
+{"t": "2026-12-11T21:30:16Z", "event": "run_finished", "run": "agent-a1-none-s1", "status": "complete", "interactions": 1000, "spent_usd": 2.653535851999992, "hours": 1.664}
+{"t": "2026-12-11T21:30:17Z", "event": "ckpt_db_deleted", "run": "agent-a1-none-s1", "bytes": 1905125096, "checkpoints": 3000, "csv": "results/p6a/tables/agent-a1-none-s1-checkpoint-sizes.csv"}
+{"t": "2026-12-11T21:30:17Z", "event": "run_started", "run": "agent-a1-none-s2", "pid": 71494, "seed": 20261112}
+{"t": "2026-12-11T21:32:48Z", "event": "run_finished", "run": "agent-a1-context_reset-s1", "status": "complete", "interactions": 1000, "spent_usd": 2.744745903999994, "hours": 1.706}
+{"t": "2026-12-11T21:32:48Z", "event": "ckpt_db_deleted", "run": "agent-a1-context_reset-s1", "bytes": 469886232, "checkpoints": 3004, "csv": "results/p6a/tables/agent-a1-context_reset-s1-checkpoint-sizes.csv"}
+{"t": "2026-12-11T21:32:48Z", "event": "run_started", "run": "agent-a1-context_reset-s2", "pid": 71715, "seed": 20261112}
+{"t": "2026-12-11T21:33:49Z", "event": "run_finished", "run": "agent-a1-pruning-s1", "status": "complete", "interactions": 1000, "spent_usd": 2.775867799999993, "hours": 1.723}
+{"t": "2026-12-11T21:33:49Z", "event": "ckpt_db_deleted", "run": "agent-a1-pruning-s1", "bytes": 1874998584, "checkpoints": 3000, "csv": "results/p6a/tables/agent-a1-pruning-s1-checkpoint-sizes.csv"}
+{"t": "2026-12-11T21:33:49Z", "event": "run_started", "run": "agent-a1-pruning-s2", "pid": 71814, "seed": 20261112}
+{"t": "2026-12-11T23:09:14Z", "event": "run_finished", "run": "agent-a1-none-s2", "status": "complete", "interactions": 1000, "spent_usd": 5.457857700000104, "hours": 1.649}
+{"t": "2026-12-11T23:09:14Z", "event": "ckpt_db_deleted", "run": "agent-a1-none-s2", "bytes": 1934572488, "checkpoints": 2999, "csv": "results/p6a/tables/agent-a1-none-s2-checkpoint-sizes.csv"}
+{"t": "2026-12-11T23:09:14Z", "event": "run_started", "run": "agent-a1-none-s3", "pid": 81138, "seed": 20261113}
+{"t": "2026-12-11T23:13:16Z", "event": "run_finished", "run": "agent-a1-context_reset-s2", "status": "complete", "interactions": 1000, "spent_usd": 5.6425424640001225, "hours": 1.675}
+{"t": "2026-12-11T23:13:17Z", "event": "ckpt_db_deleted", "run": "agent-a1-context_reset-s2", "bytes": 500212968, "checkpoints": 3004, "csv": "results/p6a/tables/agent-a1-context_reset-s2-checkpoint-sizes.csv"}
+{"t": "2026-12-11T23:13:17Z", "event": "run_started", "run": "agent-a1-context_reset-s3", "pid": 81523, "seed": 20261113}
+{"t": "2026-12-11T23:14:48Z", "event": "run_finished", "run": "agent-a1-pruning-s2", "status": "complete", "interactions": 1000, "spent_usd": 5.70781560800013, "hours": 1.683}
+{"t": "2026-12-11T23:14:48Z", "event": "ckpt_db_deleted", "run": "agent-a1-pruning-s2", "bytes": 1935068152, "checkpoints": 3000, "csv": "results/p6a/tables/agent-a1-pruning-s2-checkpoint-sizes.csv"}
+{"t": "2026-12-11T23:14:48Z", "event": "run_started", "run": "agent-a1-pruning-s3", "pid": 81662, "seed": 20261113}
+{"t": "2026-12-11T23:49:23Z", "event": "run_finished", "run": "agent-a2-none-s1", "status": "complete", "interactions": 1000, "spent_usd": 6.714143532000218, "hours": 3.982}
+{"t": "2026-12-11T23:49:23Z", "event": "run_finished", "run": "agent-a2-none-s2", "status": "complete", "interactions": 1000, "spent_usd": 6.714143720000218, "hours": 3.982}
+{"t": "2026-12-11T23:49:38Z", "event": "run_finished", "run": "agent-a2-compaction-s1", "status": "complete", "interactions": 1000, "spent_usd": 6.7196470000002195, "hours": 3.986}
+{"t": "2026-12-11T23:50:09Z", "event": "run_finished", "run": "agent-a2-compaction-s2", "status": "complete", "interactions": 1000, "spent_usd": 6.726283936000223, "hours": 3.995}
+{"t": "2026-12-12T00:48:30Z", "event": "run_finished", "run": "agent-a1-none-s3", "status": "complete", "interactions": 1000, "spent_usd": 7.337962116000318, "hours": 1.654}
+{"t": "2026-12-12T00:48:31Z", "event": "ckpt_db_deleted", "run": "agent-a1-none-s3", "bytes": 1893525536, "checkpoints": 2999, "csv": "results/p6a/tables/agent-a1-none-s3-checkpoint-sizes.csv"}
+{"t": "2026-12-12T00:48:31Z", "event": "run_started", "run": "agent-a1-none-s4", "pid": 89211, "seed": 20261114}
+{"t": "2026-12-12T00:54:35Z", "event": "run_finished", "run": "agent-a1-context_reset-s3", "status": "complete", "interactions": 1000, "spent_usd": 7.433197300000331, "hours": 1.688}
+{"t": "2026-12-12T00:54:35Z", "event": "ckpt_db_deleted", "run": "agent-a1-context_reset-s3", "bytes": 485876920, "checkpoints": 3003, "csv": "results/p6a/tables/agent-a1-context_reset-s3-checkpoint-sizes.csv"}
+{"t": "2026-12-12T00:54:35Z", "event": "run_started", "run": "agent-a1-context_reset-s4", "pid": 89642, "seed": 20261114}
+{"t": "2026-12-12T00:56:37Z", "event": "run_finished", "run": "agent-a1-pruning-s3", "status": "complete", "interactions": 1000, "spent_usd": 7.4662638520003375, "hours": 1.697}
+{"t": "2026-12-12T00:56:37Z", "event": "ckpt_db_deleted", "run": "agent-a1-pruning-s3", "bytes": 1876186904, "checkpoints": 3000, "csv": "results/p6a/tables/agent-a1-pruning-s3-checkpoint-sizes.csv"}
+{"t": "2026-12-12T00:56:37Z", "event": "run_started", "run": "agent-a1-pruning-s4", "pid": 89878, "seed": 20261114}
+{"t": "2026-12-12T02:28:12Z", "event": "run_finished", "run": "agent-a1-none-s4", "status": "complete", "interactions": 1000, "spent_usd": 8.350670552000222, "hours": 1.661}
+{"t": "2026-12-12T02:28:12Z", "event": "ckpt_db_deleted", "run": "agent-a1-none-s4", "bytes": 1874179600, "checkpoints": 3000, "csv": "results/p6a/tables/agent-a1-none-s4-checkpoint-sizes.csv"}
+{"t": "2026-12-12T02:39:06Z", "event": "run_finished", "run": "agent-a1-context_reset-s4", "status": "complete", "interactions": 1000, "spent_usd": 8.430361252000115, "hours": 1.742}
+{"t": "2026-12-12T02:39:06Z", "event": "ckpt_db_deleted", "run": "agent-a1-context_reset-s4", "bytes": 478577872, "checkpoints": 3004, "csv": "results/p6a/tables/agent-a1-context_reset-s4-checkpoint-sizes.csv"}
+{"t": "2026-12-12T02:42:24Z", "event": "run_finished", "run": "agent-a1-pruning-s4", "status": "complete", "interactions": 1000, "spent_usd": 8.453644708000086, "hours": 1.763}
+{"t": "2026-12-12T02:42:24Z", "event": "ckpt_db_deleted", "run": "agent-a1-pruning-s4", "bytes": 1852126424, "checkpoints": 3000, "csv": "results/p6a/tables/agent-a1-pruning-s4-checkpoint-sizes.csv"}
+{"t": "2026-12-12T02:42:25Z", "event": "batch_end", "statuses": {"agent-a1-none-s1": "complete", "agent-a1-context_reset-s1": "complete", "agent-a1-pruning-s1": "complete", "agent-a2-none-s1": "complete", "agent-a2-compaction-s1": "complete", "agent-a1-none-s2": "complete", "agent-a1-context_reset-s2": "complete", "agent-a1-pruning-s2": "complete", "agent-a2-none-s2": "complete", "agent-a2-compaction-s2": "complete", "agent-a1-none-s3": "complete", "agent-a1-context_reset-s3": "complete", "agent-a1-pruning-s3": "complete", "agent-a1-none-s4": "complete", "agent-a1-context_reset-s4": "complete", "agent-a1-pruning-s4": "complete"}, "spent_usd": 8.453644708000086}

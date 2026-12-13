@@ -1,0 +1,174 @@
+{
+  "A1": {
+    "run": "pilot-hosted-a1",
+    "interactions_ok": 150,
+    "interactions_failed": 0,
+    "total_s_mean": 3.5449362786238394,
+    "total_s_median": 3.560680312104523,
+    "total_s_p90": 4.978193124756217,
+    "total_s_mean_last50": 3.3584267674852164,
+    "llm_s_mean": 2.859185551693663,
+    "mem_write_s_mean": 0.3420243046401689,
+    "retrieval_s_mean": 0.3396884389221668,
+    "api_calls_per_interaction": 3,
+    "api_retries_total": 1,
+    "http_errors": [
+      "429"
+    ],
+    "reasoning_tokens_total": 0,
+    "chat_calls": 241,
+    "in_tokens_per_interaction": 2873.2066666666665,
+    "out_tokens_per_interaction": 81.07333333333334,
+    "cost_per_interaction_usd": 0.00021300109333333335,
+    "probe_questions": 90,
+    "cost_per_probe_question_usd": 0.0001682572,
+    "api_s_per_probe_question": 0.8638277777777777,
+    "actions": 1,
+    "cost_per_action_usd": 0.0006474,
+    "action_downtime_s": [
+      9.085793166887015
+    ],
+    "pilot_cost_usd": 0.047740712,
+    "closed_loop_capacity_per_s": 0.2820925177217021,
+    "rate_60pct_per_s": 0.16925551063302124,
+    "agent_footprint_last": 112675136,
+    "ckpt_bytes_last": 45261240,
+    "store_bytes_last": 901120,
+    "history_bytes_last": null,
+    "mem_items_last": 150,
+    "batch": {
+      "n": 1000,
+      "rate_per_s": 0.16925551063302124,
+      "arrival_hours": 1.6411742030665921,
+      "per_condition": {
+        "none": {
+          "probe_questions": 230,
+          "actions": 0,
+          "cost_usd": 0.25170024933333335,
+          "probe_hours": 0.05518899691358024
+        },
+        "compaction": {
+          "probe_questions": 690,
+          "actions": 4,
+          "cost_usd": 0.3316881613333334,
+          "probe_hours": 0.16556699074074074
+        },
+        "pruning": {
+          "probe_questions": 690,
+          "actions": 4,
+          "cost_usd": 0.3290985613333334,
+          "probe_hours": 0.16556699074074074
+        },
+        "time_restart": {
+          "probe_questions": 350,
+          "actions": 1,
+          "cost_usd": 0.2718911133333333,
+          "probe_hours": 0.08398325617283951
+        },
+        "threshold_restart": {
+          "probe_questions": 690,
+          "actions": 4,
+          "cost_usd": 0.3290985613333334,
+          "probe_hours": 0.16556699074074074
+        },
+        "context_reset": {
+          "probe_questions": 690,
+          "actions": 4,
+          "cost_usd": 0.3290985613333334,
+          "probe_hours": 0.16556699074074074
+        }
+      },
+      "cost_usd": 1.8425752080000002
+    },
+    "ckpt_projection_gb": {
+      "untrimmed (none, pruning, time_restart, threshold_restart)": 2.011610666666667,
+      "trimmed every 250 (compaction, context_reset)": 0.5029026666666667,
+      "basis": "quadratic in interactions (each checkpoint holds the whole thread)"
+    }
+  },
+  "A2": {
+    "run": "pilot-hosted-a2",
+    "interactions_ok": 150,
+    "interactions_failed": 0,
+    "total_s_mean": 8.5395575221659,
+    "total_s_median": 8.551813146099448,
+    "total_s_p90": 11.769912958145142,
+    "total_s_mean_last50": 7.959496695771813,
+    "llm_s_mean": 2.439378176095585,
+    "mem_write_s_mean": 5.7609726271716255,
+    "retrieval_s_mean": 0.3392011972268422,
+    "api_calls_per_interaction": 5,
+    "api_retries_total": 1,
+    "http_errors": [
+      "429"
+    ],
+    "reasoning_tokens_total": 0,
+    "chat_calls": 398,
+    "in_tokens_per_interaction": 11371.513333333334,
+    "out_tokens_per_interaction": 245.68666666666667,
+    "cost_per_interaction_usd": 0.0009329518399999999,
+    "probe_questions": 90,
+    "cost_per_probe_question_usd": 0.00010391186666666667,
+    "api_s_per_probe_question": 0.8713344444444444,
+    "actions": 1,
+    "cost_per_action_usd": 0.003344444,
+    "action_downtime_s": [
+      239.28317766590044
+    ],
+    "pilot_cost_usd": 0.152639288,
+    "closed_loop_capacity_per_s": 0.11710208607463875,
+    "rate_60pct_per_s": 0.07026125164478325,
+    "agent_footprint_last": 127912832,
+    "ckpt_bytes_last": null,
+    "store_bytes_last": 999050,
+    "history_bytes_last": 372736,
+    "mem_items_last": 210,
+    "batch": {
+      "n": 1000,
+      "rate_per_s": 0.07026125164478325,
+      "arrival_hours": 3.9534988528545836,
+      "per_condition": {
+        "none": {
+          "probe_questions": 230,
+          "actions": 0,
+          "cost_usd": 0.9568515693333332,
+          "probe_hours": 0.05566858950617284
+        },
+        "compaction": {
+          "probe_questions": 890,
+          "actions": 6,
+          "cost_usd": 1.0455000653333333,
+          "probe_hours": 0.215413237654321
+        },
+        "pruning": {
+          "probe_questions": 890,
+          "actions": 6,
+          "cost_usd": 1.0254334013333333,
+          "probe_hours": 0.215413237654321
+        },
+        "time_restart": {
+          "probe_questions": 570,
+          "actions": 3,
+          "cost_usd": 0.9921816039999999,
+          "probe_hours": 0.13796128703703703
+        },
+        "threshold_restart": {
+          "probe_questions": 890,
+          "actions": 6,
+          "cost_usd": 1.0254334013333333,
+          "probe_hours": 0.215413237654321
+        },
+        "context_reset": {
+          "probe_questions": 890,
+          "actions": 6,
+          "cost_usd": 1.0254334013333333,
+          "probe_hours": 0.215413237654321
+        }
+      },
+      "cost_usd": 6.070833442666666
+    }
+  },
+  "batch_cost_usd": 7.913408650666667,
+  "pilot_cost_usd": 0.20038,
+  "ledger_total_usd": 0.210136912
+}

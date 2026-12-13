@@ -1,0 +1,20 @@
+{
+ "name": "full-k0-n1000-x0.5-r1",
+ "variant": "full",
+ "k": 0,
+ "n": 1000,
+ "size_mult": 0.5,
+ "rep": 1,
+ "bytes_end": 1263255712,
+ "bytes_after_vacuum": 1262411776,
+ "checkpoint_rows": 3000,
+ "oldest_checkpoint_messages": 0,
+ "content_ok": true,
+ "write_s_total": 11.231958682183176,
+ "write_s_median": 0.010066749295219779,
+ "write_s_p95": 0.025292458944022655,
+ "write_s_last100_median": 0.019753979053348303,
+ "delete_s_total": 0,
+ "restore_s_final": 0.007289166562259197,
+ "restore_s_max": 0.007289166562259197
+}

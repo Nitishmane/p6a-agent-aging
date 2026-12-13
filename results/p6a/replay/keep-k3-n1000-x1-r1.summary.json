@@ -1,0 +1,20 @@
+{
+ "name": "keep-k3-n1000-x1-r1",
+ "variant": "keep",
+ "k": 3,
+ "n": 1000,
+ "size_mult": 1,
+ "rep": 1,
+ "bytes_end": 12768808,
+ "bytes_after_vacuum": 3821568,
+ "checkpoint_rows": 3,
+ "oldest_checkpoint_messages": 1998,
+ "content_ok": true,
+ "write_s_total": 16.733789299614727,
+ "write_s_median": 0.01145454216748476,
+ "write_s_p95": 0.031126874964684248,
+ "write_s_last100_median": 0.02172781270928681,
+ "delete_s_total": 0.5324246292002499,
+ "restore_s_final": 0.00761079229414463,
+ "restore_s_max": 0.00761079229414463
+}

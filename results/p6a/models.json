@@ -1,0 +1,57 @@
+{
+  "status": "APPROVED by owner 2026-11-10",
+  "proposed_on": "2026-11-10",
+  "note": "P6a is a local soak study with no hosted calls, so the six-slot hosted matrix from the master brief does not apply. One small open-weight model is served by both local runtimes, so R1 and R2 differ only in runtime. It also backs agents A1 and A2. Projected API spend: 0 USD.",
+  "models": [
+    {
+      "role": "R1 / A1 / A2 backend",
+      "runtime": "ollama 0.40.5 (own `ollama serve` process on a private port, not the shared app daemon)",
+      "id": "qwen3:8b",
+      "weights_blob_sha256_prefix": "a3de86cd1c13",
+      "size_bytes": 5225374496,
+      "quantisation": "Q4_K_M (GGUF)",
+      "licence": "apache-2.0",
+      "temperature": 0
+    },
+    {
+      "role": "R2",
+      "runtime": "mlx-lm 0.32.2 server",
+      "id": "mlx-community/Qwen3-8B-4bit",
+      "hf_revision": "545dc4251c05440727734bcd94334791f6ab0192",
+      "size_bytes": 4623784971,
+      "quantisation": "MLX 4-bit, group size 64",
+      "licence": "apache-2.0",
+      "base": "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218",
+      "temperature": 0
+    },
+    {
+      "role": "A1/A2 embedder (supporting, added 2026-11-10)",
+      "runtime": "ollama 0.40.5 (same private serve as R1)",
+      "id": "nomic-embed-text:latest",
+      "weights_blob_sha256_prefix": "970aa74c0a90",
+      "size_bytes": 274290656,
+      "licence": "apache-2.0",
+      "note": "mem0's default Ollama embedder; A1 uses it too so both agents retrieve with the same embeddings."
+    }
+  ],
+  "caveat": "The two runtimes start from the same base weights, but their 4-bit quantisations differ (GGUF Q4_K_M vs MLX affine 4-bit), so quality numbers are not comparable across R1 and R2. Resource-aging trends, the headline claim, are not affected by this.",
+  "thinking_mode": "disabled (/no_think) so output length stays stable across the soak",
+  "amendments": [
+    {
+      "date": "2026-11-12",
+      "approved_by": "owner, in session",
+      "change": "Agent arm (A1/A2) moved from local qwen3:8b via R1 to hosted qwen/qwen3-32b on OpenRouter (temperature 0, reasoning off, pinned provider, no fallbacks); embeddings hosted (cheapest stable embedding model, recorded at run time). Runtime soaks R1/R2 stay local with qwen3:8b / Qwen3-8B-4bit.",
+      "reason": "frees the shared heavy slot: all 12 agent runs fit in one parallel batch; projected cost ~8 USD, under the 150 USD cap",
+      "pricing_seen_2026-11-12": {
+        "qwen/qwen3-32b": {
+          "in_per_M": 0.08,
+          "out_per_M": 0.28
+        },
+        "qwen/qwen3-14b": {
+          "in_per_M": 0.12,
+          "out_per_M": 0.24
+        }
+      }
+    }
+  ]
+}

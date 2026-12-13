@@ -1,0 +1,18 @@
+{"t": "2026-12-11T21:33:49Z", "event": "start", "start_n": 0, "args": {"agent": "A1", "interactions": 1000, "rate": 0.17, "probe_start": 250, "probe_every": 250, "rejuv": "pruning", "backend": "hosted", "port": 0, "rejuv_every": 250, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "agent-a1-pruning-s2"}}
+{"t": "2026-12-11T21:33:49Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-12-11T21:33:50Z", "event": "agent_started", "ready_s": 0.8558487920090556, "pid": 71815, "port": 54926, "backend": "hosted"}
+{"t": "2026-12-11T21:34:50Z", "event": "footprint_baseline", "bytes": 91767456}
+{"t": "2026-12-11T22:00:47Z", "event": "probe", "n": 250, "tag": "scheduled", "accuracy": 1.0, "n_eligible": 50, "seconds": 46.96235366584733}
+{"t": "2026-12-11T22:01:30Z", "event": "probe", "n": 250, "tag": "pre_action", "accuracy": 1.0, "n_eligible": 50, "seconds": 43.13953833375126}
+{"t": "2026-12-11T22:02:13Z", "event": "probe", "n": 250, "tag": "post_action", "accuracy": 1.0, "n_eligible": 50, "seconds": 42.99544304097071}
+{"t": "2026-12-11T22:23:42Z", "event": "probe", "n": 500, "tag": "scheduled", "accuracy": 0.95, "n_eligible": 60, "seconds": 54.82511195773259}
+{"t": "2026-12-11T22:24:36Z", "event": "probe", "n": 500, "tag": "pre_action", "accuracy": 0.95, "n_eligible": 60, "seconds": 53.39829458389431}
+{"t": "2026-12-11T22:25:39Z", "event": "probe", "n": 500, "tag": "post_action", "accuracy": 0.25, "n_eligible": 60, "seconds": 62.746249000076205}
+{"t": "2026-12-11T22:49:07Z", "event": "probe", "n": 750, "tag": "scheduled", "accuracy": 0.4166666666666667, "n_eligible": 60, "seconds": 95.53616133285686}
+{"t": "2026-12-11T22:50:46Z", "event": "probe", "n": 750, "tag": "pre_action", "accuracy": 0.4166666666666667, "n_eligible": 60, "seconds": 99.62422233307734}
+{"t": "2026-12-11T22:53:03Z", "event": "probe", "n": 750, "tag": "post_action", "accuracy": 0.16666666666666666, "n_eligible": 60, "seconds": 136.62546249991283}
+{"t": "2026-12-11T23:12:46Z", "event": "probe", "n": 1000, "tag": "scheduled", "accuracy": 0.3, "n_eligible": 60, "seconds": 57.144671082962304}
+{"t": "2026-12-11T23:13:39Z", "event": "probe", "n": 1000, "tag": "pre_action", "accuracy": 0.2833333333333333, "n_eligible": 60, "seconds": 52.506755040958524}
+{"t": "2026-12-11T23:14:39Z", "event": "probe", "n": 1000, "tag": "post_action", "accuracy": 0.11666666666666667, "n_eligible": 60, "seconds": 60.4498762502335}
+{"t": "2026-12-11T23:14:39Z", "event": "stopped", "elapsed_s": 6050.148552583996, "budget_stop": false}
+{"t": "2026-12-11T23:14:48Z", "event": "ckpt_db_deleted", "bytes": 1935068152, "checkpoints": 3000, "sizes_csv": "results/p6a/tables/agent-a1-pruning-s2-checkpoint-sizes.csv", "policy": "hosted batch disk cap (export sizes, then delete)"}

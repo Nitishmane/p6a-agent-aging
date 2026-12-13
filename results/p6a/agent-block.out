@@ -1,0 +1,1319 @@
+Tue Nov 10 21:15:02 PST 2026 queue agent-a1-none (free 76 GB)
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a local gpt-oss-20b p1-norunbook seed 3 (~65 min) since 2026-11-10 19:45:36
+[with-slot] 06-aging-alerting-capacity-scheduling holds slot 'heavy' after 640s wait. Running: bash -c scripts/assert_local.sh && .venv/bin/python -m p6a.agent_run --agent A1 --interactions 2000 --rate 0.14       --probe-start 250 --probe-every 250 --rejuv none --rejuv-every 300 --rejuv-every-s 3600       --footprint-growth-frac 0.2 --prune-cap 250 --max-hours 7 --run-id agent-a1-none;       rc=$?; for p in 11500 11700; do lsof -nP -iTCP:$p -sTCP:LISTEN -t | xargs kill 2>/dev/null; done; exit $rc
+assert_local: ok (loopback endpoints only, no cluster used)
+Wed Nov 11 03:05:37 PST 2026 agent-a1-none exit 0
+Wed Nov 11 03:05:37 PST 2026 queue agent-a2-none (free 38 GB)
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a final: local remainder (~35 min) + verify local patches (~40 min) since 2026-11-11 03:05:40
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners checkov+trivy all cases (~45 min) since 2026-11-11 03:18:13
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 1 (<100 min) since 2026-11-11 03:33:10
+[with-slot] 06-aging-alerting-capacity-scheduling holds slot 'heavy' after 7630s wait. Running: bash -c scripts/assert_local.sh && .venv/bin/python -m p6a.agent_run --agent A2 --interactions 1000 --rate 0.048       --probe-start 250 --probe-every 250 --rejuv none --rejuv-every 150 --rejuv-every-s 3600       --footprint-growth-frac 0.2 --prune-cap 250 --max-hours 8 --run-id agent-a2-none;       rc=$?; for p in 11500 11700; do lsof -nP -iTCP:$p -sTCP:LISTEN -t | xargs kill 2>/dev/null; done; exit $rc
+assert_local: ok (loopback endpoints only, no cluster used)
+Wed Nov 11 12:03:47 PST 2026 agent-a2-none exit 0
+Wed Nov 11 12:03:48 PST 2026 queue agent-a1-compaction (free 34 GB)
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a scanners custom policies all cases (~60 min) since 2026-11-11 12:03:50
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b pilot-local block 2 (<100 min) since 2026-11-11 12:27:58
+[with-slot] 06-aging-alerting-capacity-scheduling holds slot 'heavy' after 7365s wait. Running: bash -c scripts/assert_local.sh && .venv/bin/python -m p6a.agent_run --agent A1 --interactions 2000 --rate 0.14       --probe-start 250 --probe-every 250 --rejuv compaction --rejuv-every 300 --rejuv-every-s 3600       --footprint-growth-frac 0.2 --prune-cap 250 --max-hours 7 --run-id agent-a1-compaction;       rc=$?; for p in 11500 11700; do lsof -nP -iTCP:$p -sTCP:LISTEN -t | xargs kill 2>/dev/null; done; exit $rc
+assert_local: ok (loopback endpoints only, no cluster used)
+--- relaunch Wed Nov 11 17:41:40 PST 2026
+--- relaunch v3 Wed Nov 11 19:56:39 PST 2026
+Wed Nov 11 20:42:15 PST 2026 deleted results/p6a/raw/agent-a1-compaction/state/checkpoints.sqlite (1498517504 bytes, logged)
+Wed Nov 11 20:42:15 PST 2026 queue agent-a1-none-v3 (free 42 GB)
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot qwen3.6-35b-a3b@q4_K_M (~60 min) since 2026-11-11 20:42:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a verify local gpt-oss patches (~40 min) since 2026-11-11 21:51:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a verify local gpt-oss patches (~40 min) since 2026-11-11 21:51:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3a verify local gpt-oss patches (~40 min) since 2026-11-11 21:51:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2A MCP crawl S4-S6 as admin (up, plant, crawl, down; <75 min) since 2026-11-11 21:54:48
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 1 (<100 min) since 2026-11-11 22:10:39
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    06-aging-alerting-capacity-scheduling: p6b live pilot: kind p6b, 4 trials (~80 min) since 2026-11-11 23:52:37
+[with-slot] 06-aging-alerting-capacity-scheduling holds slot 'heavy' after 15480s wait. Running: bash -c scripts/assert_local.sh && .venv/bin/python -m p6a.agent_run --agent A1 --interactions 1500 --rate 0.067       --probe-start 250 --probe-every 250 --rejuv none --rejuv-every 250 --rejuv-every-s 3600       --footprint-growth-frac 0.2 --prune-cap 250 --max-hours 10 --run-id agent-a1-none-v3;       rc=$?; scripts/kill_own_ports.sh 11500 11700; exit $rc
+assert_local: ok (loopback endpoints only, no cluster used)
+Thu Nov 12 07:33:07 PST 2026 agent-a1-none-v3 exit 0
+Thu Nov 12 07:33:07 PST 2026 queue agent-a2-none-v3 (free 32 GB)
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    04-local-models-and-inference-routing: p4a local pilot gemma-4-26b-a4b@q4_K_M (~60 min) since 2026-11-12 07:33:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    01-agent-security-boundary: p1a H2B+H3 MCP crawl S4-S6 as view + S8 admin/read-only (<110 min) since 2026-11-12 07:47:11
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3b coupling probe (~15 min) since 2026-11-12 08:08:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3b coupling probe (~15 min) since 2026-11-12 08:08:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3b coupling probe (~15 min) since 2026-11-12 08:08:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3b coupling probe (~15 min) since 2026-11-12 08:08:02
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3c feasibility probe: kind hub + ArgoCD + 3 KWOK spokes (<60 min) since 2026-11-12 08:12:30
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3c feasibility probe: kind hub + ArgoCD + 3 KWOK spokes (<60 min) since 2026-11-12 08:12:30
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    03-iac-drift-and-gitops-scale: p3c feasibility probe: kind hub + ArgoCD + 3 KWOK spokes (<60 min) since 2026-11-12 08:12:30
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5c smoke: 3 engines x 1k series (~10 min) since 2026-11-12 08:15:09
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+[with-slot] 06-aging-alerting-capacity-scheduling is waiting for slot 'heavy' (capacity 1). Held by:
+    05-vehicle-telemetry-and-data-residency: p5a local qwen3.8:27b full-v2-local block 2 (<100 min) since 2026-11-12 08:16:16
+--- local agent block stopped Thu Nov 12 09:48:45 PST 2026: owner switched agent arm to hosted qwen3-32b

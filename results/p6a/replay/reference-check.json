@@ -1,0 +1,14 @@
+{
+ "full": {
+  "replay_bytes": 1852458392,
+  "recorded_bytes": 1851163936,
+  "ratio": 1.0006992659995295,
+  "within_2pct": true
+ },
+ "reset": {
+  "replay_bytes": 487544088,
+  "recorded_bytes": 495916336,
+  "ratio": 0.9831176200656556,
+  "within_2pct": true
+ }
+}

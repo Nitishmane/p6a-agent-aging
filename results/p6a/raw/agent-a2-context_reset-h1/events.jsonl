@@ -1,0 +1,21 @@
+{"t": "2026-11-13T20:34:10Z", "event": "start", "start_n": 0, "args": {"agent": "A2", "interactions": 1000, "rate": 0.07, "probe_start": 250, "probe_every": 250, "rejuv": "context_reset", "backend": "hosted", "port": 0, "rejuv_every": 150, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "agent-a2-context_reset-h1"}}
+{"t": "2026-11-13T20:34:10Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-11-13T20:34:11Z", "event": "agent_started", "ready_s": 1.2763195000588894, "pid": 68313, "port": 62778, "backend": "hosted"}
+{"t": "2026-11-13T20:35:12Z", "event": "footprint_baseline", "bytes": 117083008}
+{"t": "2026-11-13T21:10:46Z", "event": "probe", "n": 150, "tag": "pre_action", "accuracy": 0.5666666666666667, "n_eligible": 30, "seconds": 27.23890995932743}
+{"t": "2026-11-13T21:11:12Z", "event": "probe", "n": 150, "tag": "post_action", "accuracy": 0.5333333333333333, "n_eligible": 30, "seconds": 26.32396295806393}
+{"t": "2026-11-13T21:34:30Z", "event": "probe", "n": 250, "tag": "scheduled", "accuracy": 0.6, "n_eligible": 50, "seconds": 53.116726708132774}
+{"t": "2026-11-13T21:46:35Z", "event": "probe", "n": 300, "tag": "pre_action", "accuracy": 0.6166666666666667, "n_eligible": 60, "seconds": 58.66991037502885}
+{"t": "2026-11-13T21:47:19Z", "event": "probe", "n": 300, "tag": "post_action", "accuracy": 0.6166666666666667, "n_eligible": 60, "seconds": 43.59660833282396}
+{"t": "2026-11-13T22:22:48Z", "event": "probe", "n": 450, "tag": "pre_action", "accuracy": 0.6166666666666667, "n_eligible": 60, "seconds": 72.04111754195765}
+{"t": "2026-11-13T22:23:46Z", "event": "probe", "n": 450, "tag": "post_action", "accuracy": 0.6166666666666667, "n_eligible": 60, "seconds": 57.54407383268699}
+{"t": "2026-11-13T22:33:52Z", "event": "probe", "n": 500, "tag": "scheduled", "accuracy": 0.6, "n_eligible": 60, "seconds": 43.63193558296189}
+{"t": "2026-11-13T22:58:04Z", "event": "probe", "n": 600, "tag": "pre_action", "accuracy": 0.5833333333333334, "n_eligible": 60, "seconds": 61.065104458946735}
+{"t": "2026-11-13T22:58:47Z", "event": "probe", "n": 600, "tag": "post_action", "accuracy": 0.5833333333333334, "n_eligible": 60, "seconds": 42.24720575008541}
+{"t": "2026-11-14T01:53:12Z", "event": "probe", "n": 750, "tag": "scheduled", "accuracy": 0.5166666666666667, "n_eligible": 60, "seconds": 45.309943915810436}
+{"t": "2026-11-14T01:53:56Z", "event": "probe", "n": 750, "tag": "pre_action", "accuracy": 0.5166666666666667, "n_eligible": 60, "seconds": 44.72124091722071}
+{"t": "2026-11-14T01:54:35Z", "event": "probe", "n": 750, "tag": "post_action", "accuracy": 0.5333333333333333, "n_eligible": 60, "seconds": 38.12647624965757}
+{"t": "2026-11-14T02:28:36Z", "event": "probe", "n": 900, "tag": "pre_action", "accuracy": 0.4666666666666667, "n_eligible": 60, "seconds": 42.946546291932464}
+{"t": "2026-11-14T02:29:09Z", "event": "probe", "n": 900, "tag": "post_action", "accuracy": 0.48333333333333334, "n_eligible": 60, "seconds": 33.11990049993619}
+{"t": "2026-11-14T02:52:28Z", "event": "probe", "n": 1000, "tag": "scheduled", "accuracy": 0.4666666666666667, "n_eligible": 60, "seconds": 46.44609574973583}
+{"t": "2026-11-14T02:52:28Z", "event": "stopped", "elapsed_s": 14327.91036687512, "budget_stop": false}

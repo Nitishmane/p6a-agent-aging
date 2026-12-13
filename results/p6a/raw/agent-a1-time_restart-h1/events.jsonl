@@ -1,0 +1,13 @@
+{"t": "2026-11-13T20:34:10Z", "event": "start", "start_n": 0, "args": {"agent": "A1", "interactions": 1000, "rate": 0.17, "probe_start": 250, "probe_every": 250, "rejuv": "time_restart", "backend": "hosted", "port": 0, "rejuv_every": 250, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "agent-a1-time_restart-h1"}}
+{"t": "2026-11-13T20:34:10Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-11-13T20:34:11Z", "event": "agent_started", "ready_s": 1.2846283330582082, "pid": 68318, "port": 62779, "backend": "hosted"}
+{"t": "2026-11-13T20:35:12Z", "event": "footprint_baseline", "bytes": 102091200}
+{"t": "2026-11-13T20:59:47Z", "event": "probe", "n": 250, "tag": "scheduled", "accuracy": 1.0, "n_eligible": 50, "seconds": 64.17524308385327}
+{"t": "2026-11-13T21:24:08Z", "event": "probe", "n": 500, "tag": "scheduled", "accuracy": 0.95, "n_eligible": 60, "seconds": 58.078898082952946}
+{"t": "2026-11-13T21:35:23Z", "event": "probe", "n": 613, "tag": "pre_action", "accuracy": 0.9166666666666666, "n_eligible": 60, "seconds": 64.87144816666842}
+{"t": "2026-11-13T21:36:22Z", "event": "probe", "n": 613, "tag": "post_action", "accuracy": 0.9166666666666666, "n_eligible": 60, "seconds": 57.53590416582301}
+{"t": "2026-11-13T21:36:42Z", "event": "footprint_baseline", "bytes": 114887040}
+{"t": "2026-11-13T21:48:39Z", "event": "probe", "n": 750, "tag": "scheduled", "accuracy": 0.8666666666666667, "n_eligible": 60, "seconds": 58.82326504215598}
+{"t": "2026-11-13T22:13:05Z", "event": "probe", "n": 1000, "tag": "scheduled", "accuracy": 0.8333333333333334, "n_eligible": 60, "seconds": 52.057692292146385}
+{"t": "2026-11-13T22:13:05Z", "event": "stopped", "elapsed_s": 5934.772267832886, "budget_stop": false}
+{"t": "2026-11-13T22:13:11Z", "event": "ckpt_db_deleted", "bytes": 1869743680, "checkpoints": 3000, "sizes_csv": "results/p6a/tables/agent-a1-time_restart-h1-checkpoint-sizes.csv", "policy": "hosted batch disk cap (export sizes, then delete)"}

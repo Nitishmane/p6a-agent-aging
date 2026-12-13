@@ -1,0 +1,109 @@
+{
+  "recorded": "2026-11-10",
+  "python": {
+    "langgraph": "1.2.20",
+    "langgraph-checkpoint-sqlite": "3.1.3",
+    "langchain-core": "1.7.7",
+    "langchain-ollama": "1.1.0",
+    "mem0ai": "2.2.1",
+    "faiss-cpu": "1.15.1",
+    "sqlite-vec": "0.1.9",
+    "ollama": "0.6.3",
+    "mlx": "0.32.4",
+    "mlx-lm": "0.32.2",
+    "psutil": "7.2.2",
+    "pymannkendall": "1.4.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "httpx": "0.28.1",
+    "huggingface_hub": "2.4.0",
+    "matplotlib": "3.11.2"
+  },
+  "runtimes": {
+    "ollama": {
+      "version": "0.40.5",
+      "binary": "/usr/local/bin/ollama (Ollama.app)",
+      "note": "latest release is v0.40.16; pinned to the installed build because the app binary is shared with other projects"
+    },
+    "mlx-lm": {
+      "version": "0.32.2",
+      "mlx": "0.32.4"
+    }
+  },
+  "models": {
+    "qwen3:8b": {
+      "ollama_manifest_digest": "500a1f067a9f",
+      "weights_blob": "a3de86cd1c13",
+      "quant": "Q4_K_M"
+    },
+    "nomic-embed-text:latest": {
+      "ollama_manifest_digest": "0a109f422b47",
+      "weights_blob": "970aa74c0a90"
+    },
+    "mlx-community/Qwen3-8B-4bit": {
+      "revision": "545dc4251c05440727734bcd94334791f6ab0192"
+    },
+    "base": "Qwen/Qwen3-8B@b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "host": {
+    "os": "15.4.1",
+    "cpu": "Apple M3 Max",
+    "mem_bytes": 68719476736
+  },
+  "licences": {
+    "langgraph": "MIT",
+    "mem0ai": "Apache-2.0",
+    "ollama": "MIT",
+    "mlx-lm": "MIT",
+    "Qwen3-8B": "Apache-2.0",
+    "nomic-embed-text": "Apache-2.0"
+  },
+  "hosted_agent_arm": {
+    "recorded": "2026-11-12",
+    "api": "OpenRouter https://openrouter.ai/api/v1 (chat/completions, embeddings), key from OPENROUTER_API_KEY",
+    "chat_model": "qwen/qwen3-32b",
+    "chat_provider": "DeepInfra (slug deepinfra, tag deepinfra/fp8, quantization fp8, context 40960)",
+    "chat_provider_routing": {
+      "order": [
+        "deepinfra"
+      ],
+      "allow_fallbacks": false
+    },
+    "chat_params": {
+      "temperature": 0,
+      "seed": 0,
+      "reasoning": {
+        "enabled": false
+      },
+      "max_tokens": {
+        "reply": 256,
+        "a1_compaction": 256,
+        "mem0_extraction": 1024,
+        "a2_consolidation": 1024
+      }
+    },
+    "chat_price_usd_per_M": {
+      "in": 0.08,
+      "out": 0.28
+    },
+    "other_providers_seen": {
+      "Tenstorrent (fp8)": {
+        "in": 0.14,
+        "out": 0.4
+      },
+      "SiliconFlow (fp8)": {
+        "in": 0.14,
+        "out": 0.57
+      }
+    },
+    "embedding_model": "perplexity/pplx-embed-v1-0.6b",
+    "embedding_provider": "Perplexity (int8)",
+    "embedding_dims": 1024,
+    "embedding_price_usd_per_M": 0.004,
+    "python": {
+      "openai": "3.48.0"
+    },
+    "reasoning_check": "setup call 2026-11-12: completion_tokens_details.reasoning_tokens=0, message.reasoning=null; every chat call's reasoning_tokens is in cost.jsonl"
+  }
+}

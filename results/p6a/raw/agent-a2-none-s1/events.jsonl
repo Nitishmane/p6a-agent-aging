@@ -1,0 +1,9 @@
+{"t": "2026-12-11T19:50:27Z", "event": "start", "start_n": 0, "args": {"agent": "A2", "interactions": 1000, "rate": 0.07, "probe_start": 250, "probe_every": 250, "rejuv": "none", "backend": "hosted", "port": 0, "rejuv_every": 150, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "agent-a2-none-s1"}}
+{"t": "2026-12-11T19:50:27Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-12-11T19:50:29Z", "event": "agent_started", "ready_s": 1.2769430000334978, "pid": 57969, "port": 59922, "backend": "hosted"}
+{"t": "2026-12-11T19:51:29Z", "event": "footprint_baseline", "bytes": 107102928}
+{"t": "2026-12-11T20:50:45Z", "event": "probe", "n": 250, "tag": "scheduled", "accuracy": 0.66, "n_eligible": 50, "seconds": 42.60206554085016}
+{"t": "2026-12-11T21:50:55Z", "event": "probe", "n": 500, "tag": "scheduled", "accuracy": 0.7, "n_eligible": 60, "seconds": 86.22396166715771}
+{"t": "2026-12-11T22:52:00Z", "event": "probe", "n": 750, "tag": "scheduled", "accuracy": 0.6333333333333333, "n_eligible": 60, "seconds": 94.03475479176268}
+{"t": "2026-12-11T23:49:17Z", "event": "probe", "n": 1000, "tag": "scheduled", "accuracy": 0.5833333333333334, "n_eligible": 60, "seconds": 51.687564957886934}
+{"t": "2026-12-11T23:49:17Z", "event": "stopped", "elapsed_s": 14329.453744833823, "budget_stop": false}

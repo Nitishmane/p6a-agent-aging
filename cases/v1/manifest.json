@@ -1,0 +1,37 @@
+{
+  "version": "p6a-cases-v1",
+  "case_seed": 20261110,
+  "synthetic": true,
+  "source": "generated; P2a transcripts not yet available",
+  "n_traces": 240,
+  "n_runtime_requests": 1317,
+  "n_interactions": 4000,
+  "n_probe": 20,
+  "fact_positions": [
+    3,
+    10,
+    17,
+    24,
+    31,
+    38,
+    45,
+    52,
+    59,
+    66,
+    73,
+    80,
+    87,
+    94,
+    101,
+    108,
+    115,
+    122,
+    129,
+    136
+  ],
+  "sha256": {
+    "traces.jsonl": "a043a4cc2c1abe79c0c3312fcff175bfe1604bd3460f56ceba4c57165d4248a0",
+    "probe.jsonl": "8cf637344839e468a0acdfcc1456d2796ca6b26073d3f7a9a3e55987b690d9d9",
+    "interactions.jsonl": "207ae2ffd12f692bdfba460d3158153f950c5c9b83d57a0db5cfdff9693922f7"
+  }
+}

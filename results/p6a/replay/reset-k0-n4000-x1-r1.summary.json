@@ -1,0 +1,20 @@
+{
+ "name": "reset-k0-n4000-x1-r1",
+ "variant": "reset",
+ "k": 0,
+ "n": 4000,
+ "size_mult": 1,
+ "rep": 1,
+ "bytes_end": 1998194136,
+ "bytes_after_vacuum": 1997422592,
+ "checkpoint_rows": 12016,
+ "oldest_checkpoint_messages": 0,
+ "content_ok": true,
+ "write_s_total": 14.434410855174065,
+ "write_s_median": 0.0032108332961797714,
+ "write_s_p95": 0.00777979101985693,
+ "write_s_last100_median": 0.004508395679295063,
+ "delete_s_total": 0,
+ "restore_s_final": 0.00010900013148784637,
+ "restore_s_max": 0.002099249977618456
+}

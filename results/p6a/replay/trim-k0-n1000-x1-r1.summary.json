@@ -1,0 +1,20 @@
+{
+ "name": "trim-k0-n1000-x1-r1",
+ "variant": "trim",
+ "k": 0,
+ "n": 1000,
+ "size_mult": 1,
+ "rep": 1,
+ "bytes_end": 504907104,
+ "bytes_after_vacuum": 501440512,
+ "checkpoint_rows": 3004,
+ "oldest_checkpoint_messages": 0,
+ "content_ok": true,
+ "write_s_total": 4.738725869450718,
+ "write_s_median": 0.0033316665794700384,
+ "write_s_p95": 0.008232584223151207,
+ "write_s_last100_median": 0.0053555413614958525,
+ "delete_s_total": 0,
+ "restore_s_final": 0.0001588328741490841,
+ "restore_s_max": 0.0018895831890404224
+}

@@ -1,0 +1,11 @@
+{"t": "2026-12-11T07:12:59Z", "event": "start", "start_n": 0, "args": {"agent": "A1", "interactions": 60, "rate": 0.5, "probe_start": 30, "probe_every": 30, "rejuv": "context_reset", "backend": "hosted", "port": 0, "rejuv_every": 30, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "smoke-a1"}}
+{"t": "2026-12-11T07:12:59Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-12-11T07:13:01Z", "event": "agent_started", "ready_s": 1.4511456247419119, "pid": 59141, "port": 56709, "backend": "hosted"}
+{"t": "2026-12-11T07:14:01Z", "event": "footprint_baseline", "bytes": 95060664}
+{"t": "2026-12-11T07:14:44Z", "event": "probe", "n": 30, "tag": "scheduled", "accuracy": 1.0, "n_eligible": 6, "seconds": 7.058129500132054}
+{"t": "2026-12-11T07:14:50Z", "event": "probe", "n": 30, "tag": "pre_action", "accuracy": 1.0, "n_eligible": 6, "seconds": 6.078450542408973}
+{"t": "2026-12-11T07:14:55Z", "event": "probe", "n": 30, "tag": "post_action", "accuracy": 1.0, "n_eligible": 6, "seconds": 4.5048472080379725}
+{"t": "2026-12-11T07:16:58Z", "event": "probe", "n": 60, "tag": "scheduled", "accuracy": 1.0, "n_eligible": 12, "seconds": 12.30259924987331}
+{"t": "2026-12-11T07:17:10Z", "event": "probe", "n": 60, "tag": "pre_action", "accuracy": 1.0, "n_eligible": 12, "seconds": 11.127883582841605}
+{"t": "2026-12-11T07:17:24Z", "event": "probe", "n": 60, "tag": "post_action", "accuracy": 1.0, "n_eligible": 12, "seconds": 14.02244700025767}
+{"t": "2026-12-11T07:17:24Z", "event": "stopped", "elapsed_s": 264.223511707969, "budget_stop": false}

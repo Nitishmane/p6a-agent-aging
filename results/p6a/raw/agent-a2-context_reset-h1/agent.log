@@ -1,0 +1,11 @@
+The 'faiss' vector store does not support keyword search. Hybrid (BM25) scoring will be disabled and search will use semantic similarity only. To enable hybrid search, switch to a store with keyword_search support (e.g. qdrant, elasticsearch, pgvector).
+Failed to load spaCy lemma model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+Failed to load spaCy full model: spaCy is not installed. Install it with: pip install mem0ai[nlp]
+Error parsing extraction response: Expecting ',' delimiter: line 82 column 6 (char 2998)
+Error parsing extraction response: Expecting ',' delimiter: line 77 column 6 (char 3056)
+Error parsing extraction response: Expecting ',' delimiter: line 1 column 2806 (char 2805)
+Error parsing extraction response: Expecting ',' delimiter: line 77 column 6 (char 2878)
+Error parsing extraction response: Expecting ',' delimiter: line 11 column 341 (char 3331)
+Error parsing extraction response: Expecting ',' delimiter: line 67 column 6 (char 2967)
+Error parsing extraction response: Expecting ',' delimiter: line 1 column 3746 (char 3745)
+Error parsing extraction response: Expecting ',' delimiter: line 1 column 3730 (char 3729)

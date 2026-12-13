@@ -1,0 +1,8 @@
+{"t": "2026-11-12T17:57:15Z", "event": "start", "start_n": 0, "args": {"agent": "A1", "interactions": 150, "rate": 0.0, "probe_start": 150, "probe_every": 250, "rejuv": "compaction", "backend": "hosted", "port": 0, "rejuv_every": 150, "rejuv_every_s": 3600, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.0, "prune_cap": 200, "max_hours": 2.0, "run_id": "pilot-hosted-a1"}}
+{"t": "2026-11-12T17:57:15Z", "event": "runtime_started", "ready_s": 0.0}
+{"t": "2026-11-12T17:57:16Z", "event": "agent_started", "ready_s": 1.4871067092753947, "pid": 34770, "port": 62406, "backend": "hosted"}
+{"t": "2026-11-12T17:58:16Z", "event": "footprint_baseline", "bytes": 100829504}
+{"t": "2026-11-12T18:06:34Z", "event": "probe", "n": 150, "tag": "scheduled", "accuracy": 1.0, "n_eligible": 30, "seconds": 25.580653375014663}
+{"t": "2026-11-12T18:07:02Z", "event": "probe", "n": 150, "tag": "pre_action", "accuracy": 1.0, "n_eligible": 30, "seconds": 27.845178000163287}
+{"t": "2026-11-12T18:07:36Z", "event": "probe", "n": 150, "tag": "post_action", "accuracy": 1.0, "n_eligible": 30, "seconds": 24.83105720905587}
+{"t": "2026-11-12T18:07:36Z", "event": "stopped", "elapsed_s": 620.9932825420983, "budget_stop": false}

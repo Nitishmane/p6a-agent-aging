@@ -1,0 +1,1 @@
+{"args": {"agent": "A2", "interactions": 1000, "rate": 0.07, "probe_start": 250, "probe_every": 250, "rejuv": "none", "backend": "hosted", "port": 0, "rejuv_every": 150, "rejuv_every_s": 3600.0, "rss_threshold_mb": 2048, "footprint_growth_frac": 0.1, "prune_cap": 250, "max_hours": 11.0, "run_id": "agent-a2-none-s2"}, "elapsed_s": 14324.635914541781}

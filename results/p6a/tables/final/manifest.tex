@@ -1,0 +1,35 @@
+\begin{tabular}{lllllrll}
+\toprule
+run & kind & backend & role & status & used & agent & condition \\
+\midrule
+agent-a1-none-h1 & agent & hosted & primary & finished & True & A1 & none \\
+agent-a1-compaction-h1 & agent & hosted & primary & finished & True & A1 & compaction \\
+agent-a1-pruning-h1 & agent & hosted & primary & finished & True & A1 & pruning \\
+agent-a1-time_restart-h1 & agent & hosted & primary & finished & True & A1 & time_restart \\
+agent-a1-threshold_restart-h1 & agent & hosted & primary & finished & True & A1 & threshold_restart \\
+agent-a1-context_reset-h1 & agent & hosted & primary & finished & True & A1 & context_reset \\
+agent-a2-none-h1 & agent & hosted & primary & finished & True & A2 & none \\
+agent-a2-compaction-h1 & agent & hosted & primary & finished & True & A2 & compaction \\
+agent-a2-pruning-h1 & agent & hosted & primary & finished & True & A2 & pruning \\
+agent-a2-time_restart-h1 & agent & hosted & primary & finished & True & A2 & time_restart \\
+agent-a2-threshold_restart-h1 & agent & hosted & primary & finished & True & A2 & threshold_restart \\
+agent-a2-context_reset-h1 & agent & hosted & primary & finished & True & A2 & context_reset \\
+agent-a1-none-v3 & agent & local & comparison & finished & True & A1 & none \\
+agent-a1-compaction-v3 & agent & local & comparison & missing & False & A1 & compaction \\
+agent-a1-pruning-v3 & agent & local & comparison & missing & False & A1 & pruning \\
+agent-a1-time_restart-v3 & agent & local & comparison & missing & False & A1 & time_restart \\
+agent-a1-threshold_restart-v3 & agent & local & comparison & missing & False & A1 & threshold_restart \\
+agent-a1-cache_flush-v3 & agent & local & comparison & missing & False & A1 & cache_flush \\
+agent-a2-none-v3 & agent & local & comparison & missing & False & A2 & none \\
+agent-a2-compaction-v3 & agent & local & comparison & missing & False & A2 & compaction \\
+agent-a2-pruning-v3 & agent & local & comparison & missing & False & A2 & pruning \\
+agent-a2-time_restart-v3 & agent & local & comparison & missing & False & A2 & time_restart \\
+agent-a2-threshold_restart-v3 & agent & local & comparison & missing & False & A2 & threshold_restart \\
+agent-a2-cache_flush-v3 & agent & local & comparison & missing & False & A2 & cache_flush \\
+soak-r1-1 & soak & local & primary & missing & False & NaN & soak \\
+soak-r2-1 & soak & local & primary & missing & False & NaN & soak \\
+soak-r1-2 & soak & local & primary & missing & False & NaN & soak \\
+soak-r2-2 & soak & local & primary & missing & False & NaN & soak \\
+soak-r1-thermal & soak & local & primary & missing & False & NaN & soak \\
+\bottomrule
+\end{tabular}
